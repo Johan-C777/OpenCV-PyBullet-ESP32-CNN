@@ -74,7 +74,7 @@ OpenCV-PyBullet-ESP32-CNN/
 - Python 3.8 o superior con:
 
   ```powershell
-  pip install pybullet opencv-python numpy pyserial tensorflow
+  pip install -r requirements.txt   # pybullet, opencv-python, numpy, pyserial, tensorflow
   ```
 
 - Arduino IDE con el paquete de placas **esp32 de Espressif** (un solo paquete instalado; ver [Solución de problemas](#-solución-de-problemas)).

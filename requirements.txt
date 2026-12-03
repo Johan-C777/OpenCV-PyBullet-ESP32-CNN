@@ -1,0 +1,5 @@
+pybullet
+opencv-python
+numpy
+pyserial
+tensorflow
